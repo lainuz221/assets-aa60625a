@@ -1,1 +1,1 @@
-{"run":"50707766297","url":"","port":"","health":"","restarts":0,"up":21013,"ts":1797837563,"status":"stopped","err":"Traceback (most recent call last):","next":"saidhussein-dev/assets-aa60625a","next_ts":1797837268}
+{"run":"50769143892","url":"","port":"","health":"","restarts":0,"up":83,"ts":1797845060,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":0}
